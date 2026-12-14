@@ -1,35 +1,45 @@
 ## Olá, eu sou o Maurílio Vilela
-- 👀 Estou interessado em java, php, html5, css3, angular, analise de dados, ciência de dados, node.js, nest.js, next.js
-- 🌱 Estou estudando angular, java e springboot
-<div>
-  <a href="https://github.com/maurilio-vilela">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=maurilio-vilela&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maurilio-vilela&layout=compact&langs_count=7&theme=dark"/>
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Maurilio-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="Maurilio-PHP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="Maurilio-PHP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  <img align="center" alt="Maurilio-PHP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Maurilio-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Maurilio-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Maurilio-Angular" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg">
-  <img align="center" alt="Maurilio-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Maurilio-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  
-  
-</div>
-  
-  ##
- 
-<div> 
-  <a href="https://facebook.com/mauriliovilela" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/mauriliovilela" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://twitter.com/VilelaMaurilio" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" target="_blank"></a>
-  <a href = "mailto:mauriliovilela20@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/mauriliovilela" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  
- 
-</div>
 
+Fundador e desenvolvedor do [Dialogix](https://www.dialogix.com.br), um CRM de atendimento e vendas pelo WhatsApp. Construo o produto de ponta a ponta: backend, frontend, infraestrutura e produto.
+
+> **In English:** Founder and developer of [Dialogix](https://www.dialogix.com.br), a multi-tenant WhatsApp CRM for customer service and sales with 24/7 AI agents. I build it end to end, from backend and frontend to infrastructure and product. Based in Brazil.
+
+### O que estou construindo
+
+**[Dialogix](https://www.dialogix.com.br)** — CRM multiempresa de atendimento e vendas pelo WhatsApp.
+
+- Agentes de IA que atendem 24 horas: triagem, vendas e follow-up por cadência
+- Agente de voz em ligações
+- Funil comercial, agenda e construtor de fluxos
+- Chat do site e Instagram Direct no mesmo atendimento
+- App no celular (PWA) e documentação pública
+- Servidor e cliente MCP (Model Context Protocol) para ligar o CRM a assistentes de IA e a ERPs
+
+**FIRMVS** — ERP com API de operações e servidor MCP, parte escrita em Go, integrado ao Dialogix.
+
+### Como trabalho
+
+- Produto próprio do começo ao fim, do banco de dados à tela do celular
+- Desenvolvimento orquestrando agentes de IA de código em paralelo, sempre com revisão e testes
+- Isolamento entre empresas e segurança tratados como regra, não como etapa
+- Interfaces em português, inglês e espanhol
+
+### Stack
+
+| Área | Ferramentas |
+| --- | --- |
+| Backend | TypeScript, Node.js, Express, Sequelize, PostgreSQL, Redis, Bull, Socket.io, Zod, Go |
+| Frontend | React 19, Vite, React Router 7, TanStack Query, Zustand, Tailwind CSS v4, shadcn/ui |
+| Site | Astro, Cloudflare Pages |
+| Infraestrutura | Docker Swarm, Traefik, Cloudflare, MinIO/S3, backups com Object Lock |
+| Qualidade | Playwright, testes de integração com Postgres e Redis descartáveis, GitHub Actions, Sentry |
+| IA | Gemini, OpenAI, Claude, MCP |
+| Pagamentos | Pix e cartão |
+
+### Contato
+
+- LinkedIn: [linkedin.com/in/mauriliovilela](https://www.linkedin.com/in/mauriliovilela/)
+- E-mail: [mauriliovilela20@gmail.com](mailto:mauriliovilela20@gmail.com)
+- X/Twitter: [@VilelaMaurilio](https://twitter.com/VilelaMaurilio)
+- Instagram: [@mauriliovilela](https://www.instagram.com/mauriliovilela)
+- Facebook: [mauriliovilela](https://facebook.com/mauriliovilela)
